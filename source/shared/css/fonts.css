@@ -1,4 +1,24 @@
-/* Caskaydia Cove, SIL Open Font License 1.1, see assets/fonts/OFL.txt */
+/*
+ * Bundled fonts, both under the SIL Open Font License 1.1:
+ *   Noto Sans (UI)               assets/fonts/OFL-NotoSans.txt
+ *   Caskaydia Cove (monospace)   assets/fonts/OFL-CaskaydiaCove.txt
+ */
+@font-face {
+  font-family: "Noto Sans";
+  src: url("assets/fonts/NotoSans-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("assets/fonts/NotoSans-Italic-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
 @font-face {
   font-family: "Caskaydia Cove";
   src: url("assets/fonts/CaskaydiaCove-Variable.ttf") format("truetype");

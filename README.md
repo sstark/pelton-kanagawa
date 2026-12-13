@@ -25,9 +25,9 @@ python3 build.py
 
 ## Notes
 
-- Uses [Caskaydia Cove](https://github.com/eliheuer/caskaydia-cove) (variable,
-  weights 200–700) for both the UI and monospace text. It is bundled in every
-  `.peltontheme`, so there's nothing to install.
+- Uses [Noto Sans](https://notofonts.github.io/) for the interface and
+  [Caskaydia Cove](https://github.com/eliheuer/caskaydia-cove) for monospace
+  text. Both are bundled in every `.peltontheme`, so there's nothing to install.
 - Pelton's own notices in an open message (blocked images, tracking pixels,
   unsubscribe, sender passport) are faded until you hover or tab to them, so the
   mail itself stands out (`css/reader.css`). A failed sender check stays at
@@ -45,7 +45,11 @@ python3 build.py
 ## Credits
 
 - Palette by [Tommaso Laurenzi (rebelot)](https://github.com/rebelot/kanagawa.nvim), MIT licensed.
-- Font: [Caskaydia Cove](https://github.com/eliheuer/caskaydia-cove), a fork of
-  Cascadia Code by Aaron Bell and Microsoft, licensed under the
-  [SIL Open Font License 1.1](OFL-CaskaydiaCove.txt). The licence also ships inside
-  each theme as `assets/fonts/OFL.txt`. The theme's MIT licence does not cover the font.
+- UI font: [Noto Sans](https://github.com/notofonts/latin-greek-cyrillic) by the
+  Noto Project Authors, licensed under the
+  [SIL Open Font License 1.1](OFL-NotoSans.txt).
+- Monospace font: [Caskaydia Cove](https://github.com/eliheuer/caskaydia-cove), a
+  fork of Cascadia Code by Aaron Bell and Microsoft, licensed under the
+  [SIL Open Font License 1.1](OFL-CaskaydiaCove.txt).
+- Both licences also ship inside each theme under `assets/fonts/`. The theme's MIT
+  licence does not cover the fonts.

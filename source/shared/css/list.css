@@ -1,6 +1,6 @@
 /*
  * Unread mail in the message list: bold sender and subject (Pelton only makes
- * the sender semibold, which barely shows in a monospace font) and an
+ * the sender semibold, which is easy to miss) and an
  * accent-colored unread dot.
  */
 :root .row.unread .sender,
