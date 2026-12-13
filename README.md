@@ -3,6 +3,8 @@
 A [Pelton](https://pelton.app) port of [Kanagawa](https://github.com/rebelot/kanagawa.nvim)
 by rebelot, the colour scheme inspired by Katsushika Hokusai's *The Great Wave off Kanagawa*.
 
+![Kanagawa Wave, Dragon and Lotus in Pelton](preview.png)
+
 | Flavor | Base | File |
 | --- | --- | --- |
 | **Wave** (default) | dark | `KanagawaWave.peltontheme` |

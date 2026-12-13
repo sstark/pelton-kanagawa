@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Zip each flavor into a .peltontheme (manifest.json at the archive root).
 
-Each container gets source/shared/ (font, font CSS, font tokens) plus the
-flavor's own files from source/<flavor>/.
+Each container gets source/shared/ (font, font CSS, font tokens), the
+flavor's own files from source/<flavor>/ and its screenshot from
+previews/<flavor>.png as preview.png.
 """
 import zipfile
 from pathlib import Path
@@ -18,6 +19,7 @@ def files(base: Path):
 
 for flavor, out_name in FLAVORS.items():
     entries = {**files(SHARED), **files(ROOT / "source" / flavor)}
+    entries["preview.png"] = ROOT / "previews" / f"{flavor}.png"
     out = ROOT / f"{out_name}.peltontheme"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as zf:
         zf.write(entries.pop("manifest.json"), "manifest.json")
