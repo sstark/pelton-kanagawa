@@ -1,0 +1,29 @@
+{
+  "surface-base": "#181616",
+  "surface-raised": "#282727",
+  "surface-overlay": "#393836",
+  "surface-sunken": "#12120f",
+  "surface-hover": "#393836",
+  "selection-bg": "color-mix(in srgb, #8ba4b0 20%, transparent)",
+  "selection-bg-strong": "color-mix(in srgb, #8ba4b0 32%, transparent)",
+
+  "text-primary": "#c5c9c5",
+  "text-secondary": "#a6a69c",
+  "text-tertiary": "#737c73",
+  "text-inverse": "#12120f",
+  "link": "#8ba4b0",
+
+  "border-subtle": "#282727",
+  "border-default": "#393836",
+  "border-strong": "#625e5a",
+
+  "accent": "#8ba4b0",
+  "accent-fg": "#12120f",
+
+  "success": "#87a987",
+  "success-bg": "#2b3328",
+  "warning": "#c4b28a",
+  "warning-bg": "#49443c",
+  "danger": "#c4746e",
+  "danger-bg": "#43242b"
+}

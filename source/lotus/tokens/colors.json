@@ -1,0 +1,29 @@
+{
+  "surface-base": "#f2ecbc",
+  "surface-raised": "#e5ddb0",
+  "surface-overlay": "#e7dba0",
+  "surface-sunken": "#dcd5ac",
+  "surface-hover": "#e4d794",
+  "selection-bg": "color-mix(in srgb, #4d699b 14%, transparent)",
+  "selection-bg-strong": "color-mix(in srgb, #4d699b 22%, transparent)",
+
+  "text-primary": "#545464",
+  "text-secondary": "#43436c",
+  "text-tertiary": "#716e61",
+  "text-inverse": "#f2ecbc",
+  "link": "#4d699b",
+
+  "border-subtle": "#e5ddb0",
+  "border-default": "#d5cea3",
+  "border-strong": "#8a8980",
+
+  "accent": "#4d699b",
+  "accent-fg": "#f2ecbc",
+
+  "success": "#5b7040",
+  "success-bg": "color-mix(in srgb, #6f894e 18%, #f2ecbc)",
+  "warning": "#9f5500",
+  "warning-bg": "color-mix(in srgb, #cc6d00 18%, #f2ecbc)",
+  "danger": "#b83b4c",
+  "danger-bg": "color-mix(in srgb, #c84053 18%, #f2ecbc)"
+}

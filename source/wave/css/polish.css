@@ -1,0 +1,32 @@
+/*
+ * Scrollbars. Pelton sets `scrollbar-width: thin` on every element, which
+ * makes the web engine draw its standard scrollbar and ignore the
+ * ::-webkit-scrollbar rules, so the colors are set with the standard
+ * `scrollbar-color` (thumb, then track). The webkit rules below are a fallback
+ * for engines without it.
+ */
+* {
+  scrollbar-color: #54546d #16161d;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  background: #16161d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #54546d;
+  background-clip: padding-box;
+  border: 3px solid transparent;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #727169;
+  background-clip: padding-box;
+}

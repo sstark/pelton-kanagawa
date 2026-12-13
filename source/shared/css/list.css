@@ -1,0 +1,14 @@
+/*
+ * Unread mail in the message list: bold sender and subject (Pelton only makes
+ * the sender semibold, which barely shows in a monospace font) and an
+ * accent-colored unread dot.
+ */
+:root .row.unread .sender,
+:root .row.unread .subject {
+  color: var(--text-primary);
+  font-weight: var(--fw-bold);
+}
+
+.row.unread .dot:not(.ring) {
+  background: var(--accent);
+}

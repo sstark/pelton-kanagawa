@@ -1,0 +1,48 @@
+/*
+ * Quieter reader chrome: Pelton's own notices in an open message (blocked
+ * images, tracking pixels, unsubscribe, sender passport) fade back so the
+ * mail itself (sender, subject, date, body) stands out. Each comes back to
+ * full strength on hover or keyboard focus. A failed sender check
+ * (.verdict.bad) is never faded.
+ */
+
+/* Remote images blocked / tracking pixels: no warning frame, faded. */
+.remote-bar,
+.pixel-bar {
+  border-color: var(--border-subtle) !important;
+  background: transparent !important;
+  opacity: 0.55;
+  transition: opacity var(--motion-fast, 0.11s) ease-out;
+}
+:root .remote-bar .remote-text {
+  color: var(--text-secondary);
+}
+
+/* Header badges: unsubscribe, sender passport chips, reading time. */
+.badges-row,
+.unsub {
+  opacity: 0.55;
+  transition: opacity var(--motion-fast, 0.11s) ease-out;
+}
+
+.remote-bar:hover,
+.remote-bar:focus-within,
+.pixel-bar:hover,
+.pixel-bar:focus-within,
+.badges-row:hover,
+.badges-row:focus-within,
+.unsub:hover,
+.unsub:focus-visible {
+  opacity: 1;
+}
+
+/* Never hide a real warning: a sender that failed verification stays loud. */
+.badges-row:has(.verdict.bad) {
+  opacity: 1;
+}
+
+/* The date is part of the mail: one step brighter than other meta text. */
+:root .from-row .date,
+:root .head .date {
+  color: var(--text-secondary);
+}
