@@ -17,6 +17,9 @@ Download a `.peltontheme` file, then in Pelton go to **Settings → Themes → I
 
 ## Build from source
 
+The sources and build script live at
+<https://github.com/sstark/pelton-kanagawa>.
+
 Each flavor lives in `source/<flavor>/` (`manifest.json`, `tokens/colors.json`,
 `css/polish.css`); the bundled font, its `@font-face` CSS and the font tokens live
 in `source/shared/` and go into every flavor. Rebuild the packs with:
@@ -48,7 +51,7 @@ python3 build.py
 
 - Palette by [Tommaso Laurenzi (rebelot)](https://github.com/rebelot/kanagawa.nvim), MIT licensed.
 - Scrollbar CSS adapted from the Catppuccin theme in the
-  [Pelton theme gallery](https://github.com/TRC-Loop/pelton-themes) by Arne K., MIT licensed.
+  [Pelton theme gallery](https://github.com/peltonapp/themes) by Arne K., MIT licensed.
 - UI font: [Noto Sans](https://github.com/notofonts/latin-greek-cyrillic) by the
   Noto Project Authors, licensed under the
   [SIL Open Font License 1.1](OFL-NotoSans.txt).

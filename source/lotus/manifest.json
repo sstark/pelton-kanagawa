@@ -3,13 +3,13 @@
   "id": "kanagawa-lotus",
   "name": "Kanagawa Lotus",
   "author": "Sebastian Stark",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "Light theme inspired by Katsushika Hokusai's The Great Wave off Kanagawa: Lotus flavor.",
   "homepage": "https://github.com/rebelot/kanagawa.nvim",
   "license": "MIT",
   "base": "light",
   "pelton": {
-    "min": "1.0.8"
+    "min": "2026.4"
   },
   "tokens": [
     "tokens/colors.json",

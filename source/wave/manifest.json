@@ -3,13 +3,13 @@
   "id": "kanagawa-wave",
   "name": "Kanagawa Wave",
   "author": "Sebastian Stark",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "Dark theme inspired by Katsushika Hokusai's The Great Wave off Kanagawa: the default Wave flavor.",
   "homepage": "https://github.com/rebelot/kanagawa.nvim",
   "license": "MIT",
   "base": "dark",
   "pelton": {
-    "min": "1.0.8"
+    "min": "2026.4"
   },
   "tokens": [
     "tokens/colors.json",
