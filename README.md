@@ -45,6 +45,8 @@ python3 build.py
 ## Credits
 
 - Palette by [Tommaso Laurenzi (rebelot)](https://github.com/rebelot/kanagawa.nvim), MIT licensed.
+- Scrollbar CSS adapted from the Catppuccin theme in the
+  [Pelton theme gallery](https://github.com/TRC-Loop/pelton-themes) by Arne K., MIT licensed.
 - UI font: [Noto Sans](https://github.com/notofonts/latin-greek-cyrillic) by the
   Noto Project Authors, licensed under the
   [SIL Open Font License 1.1](OFL-NotoSans.txt).
